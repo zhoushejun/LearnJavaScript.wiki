@@ -1,6 +1,7 @@
 #学习资料：  
 学习网址：https://developer.mozilla.org/zh-CN/docs/Learn/Getting_started_with_the_web/JavaScript_basics。  
 Document对象的Element（元素）接口学习网址：https://developer.mozilla.org/zh-CN/docs/Web/API/Element  
+JavaScrip 学习网址：https://developer.mozilla.org/zh-CN/docs/Web/JavaScript  
 JavaScript 指南：https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Guide
 
 #开发工具：  
