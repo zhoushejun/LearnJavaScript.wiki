@@ -9,3 +9,6 @@ Document对象的Element（元素）接口学习网址：https://developer.mozil
     Safari  
 JavaScript调试工具:  
 https://developer.mozilla.org/zh-CN/docs/Tools/Debugger
+```
+该调试工具使用的浏览器是Firefox，其实使用"Safari->开发->显示Web检查器"也可进行调试功能。
+```
